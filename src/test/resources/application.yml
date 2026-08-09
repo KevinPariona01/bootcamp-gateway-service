@@ -1,0 +1,7 @@
+jwt:
+  secret: test-secret
+
+spring:
+  cloud:
+    config:
+      enabled: false

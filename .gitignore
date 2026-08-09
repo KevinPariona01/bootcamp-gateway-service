@@ -1,0 +1,50 @@
+# Maven
+target/
+
+# Logs
+logs/
+*.log
+
+# IDE IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# NetBeans
+nbproject/private/
+
+# Compilados Java
+*.class
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Coverage
+.coverage
+jacoco.exec
+
+# Maven Wrapper logs
+.mvn/wrapper/maven-wrapper.jar
+
+# Entornos
+.env
+
+# Docker volumes locales
+data/
+mongodb-data/
+
+# Archivos de pruebas
+surefire-reports/
+failsafe-reports/
